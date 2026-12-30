@@ -206,7 +206,7 @@
       "featured": true,
       "images": [
         {"src": "images/products/huda-easy-blur-foundation.jpg", "alt": "كريم أساس إيزي بلير من هدى بيوتي مع عينة من اللون", "alt_en": "Huda Beauty Easy Blur Foundation with a swatch"},
-        {"src": "images/products/huda-easy-blur-foundation-shades.jpg", "alt": "علب الدرجات 100B و150G و210B و220N وتجربتها على اليد", "alt_en": "Shades 100B, 150G, 210B and 220N, boxes and hand swatches"}
+        {"src": "images/products/huda-easy-blur-foundation-shades.jpg", "alt": "تجربة الدرجات 100B و150G و210B و220N على اليد", "alt_en": "Shades 100B, 150G, 210B and 220N swatched on the hand"}
       ],
       "variants": [
         {"id": "huda-easy-blur-foundation-100b", "shade": "Milkshake 100B", "shade_en": "Milkshake 100B", "swatch": "#FCDCBA", "swatchImage": "images/products/swatches/huda-easy-blur-foundation-100b.jpg", "price": 4.000, "available": true},

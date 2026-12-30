@@ -5,488 +5,170 @@
     { "id": "eyes", "name": "العيون", "name_en": "Eyes" },
     { "id": "gifts", "name": "الهدايا", "name_en": "Gifts" },
     { "id": "tools", "name": "الفرش والأدوات", "name_en": "Brushes & tools" },
-    { "id": "nails", "name": "العناية بالأظافر", "name_en": "Nail care" }
+    { "id": "nails", "name": "العناية بالأظافر", "name_en": "Nail care" },
+    { "id": "hair", "name": "الشعر", "name_en": "Hair" }
   ],
   "products": [
     {
-      "id": "sula-liquid-blush",
-      "name": "بلاشر سائل سولا بيوتي",
-      "name_en": "Sula Beauty Liquid Blush",
+      "id": "huda-baby-blush-duo",
+      "name": "ثنائي أحمر الخدود الصغير من هدى بيوتي",
+      "name_en": "Huda Beauty Baby Blush Duo",
       "category": "face",
-      "description": "تركيبة سائلة خفيفة ومنتشرة، تندمج بسلاسة مع البشرة لتمنحك إشراقة تدوم طويلاً.",
-      "description_en": "A lightweight, viral liquid formula that blends seamlessly into the skin for a long-lasting, radiant glow.",
-      "featured": true,
-      "optionLabel": "اللون",
-      "optionLabel_en": "Shade",
-      "images": [
-        {"src": "images/products/blush.svg", "alt": "صورة توضيحية لبلاشر سائل سولا بيوتي", "alt_en": "Placeholder image for Sula Beauty Liquid Blush"}
-      ],
-      "variants": [
-        {"id": "sula-liquid-blush-girly", "shade": "Girly (وردي)", "shade_en": "Girly (rose)", "price": 3.500, "available": true},
-        {"id": "sula-liquid-blush-mango", "shade": "Mango (نود)", "shade_en": "Mango (nude)", "price": 3.500, "available": true}
-      ]
-    },
-    {
-      "id": "sula-lip-gloss",
-      "name": "جلو ملمع الشفاه",
-      "name_en": "Sula Lip Gloss",
-      "category": "lips",
-      "description": "ملمع عالي اللمعان وغير لزج، يرطّب الشفاه ويمنحها لمسة لون شفافة.",
-      "description_en": "High-shine, non-sticky gloss that hydrates the lips while adding a sheer tint of color.",
-      "featured": true,
-      "optionLabel": "اللون",
-      "optionLabel_en": "Shade",
-      "images": [
-        {"src": "images/products/gloss.svg", "alt": "صورة توضيحية لملمع الشفاه", "alt_en": "Placeholder image for Sula Lip Gloss"}
-      ],
-      "variants": [
-        {"id": "sula-lip-gloss-rose", "shade": "وردي", "shade_en": "Rose", "price": 2.000, "available": true},
-        {"id": "sula-lip-gloss-berry", "shade": "توتي", "shade_en": "Berry", "price": 2.000, "available": true},
-        {"id": "sula-lip-gloss-nude", "shade": "نود", "shade_en": "Nude", "price": 2.000, "available": false}
-      ]
-    },
-    {
-      "id": "sula-eyeliner-kohl",
-      "name": "كحل سائل ومحدد العيون",
-      "name_en": "Sula Liquid Eyeliner & Kohl",
-      "category": "eyes",
-      "description": "قلم كحل أسود عميق مقاوم للماء، مع طرف سائل دقيق جداً لإطلالات حادة تدوم طويلاً.",
-      "description_en": "Deep black, waterproof eyeliner pencil paired with an ultra-precise liquid tip for sharp, long-lasting looks.",
+      "optionLabel": "المجموعة",
+      "optionLabel_en": "Set",
+      "description": "ثنائي صغير جاهز للسفر من أحمر الخدود. استمتعي بإطلالة متألقة وطبيعية مع بلشر فلتر السائل من هدى بيوتي. الحل المثالي لمن ترغب في إضافة لمسة من اللون تدوم طويلاً وتمنح بشرتها إشراقة شبابية. في كل علبة حبتان، 2 مل لكل حبة.",
+      "description_en": "A mini, travel-ready blush duo. Get a glowing, natural look with Huda Beauty Blush Filter liquid blush: the perfect way to add a long-lasting touch of colour and a youthful glow. Each box holds two 2 ml blushes.",
       "featured": true,
       "images": [
-        {"src": "images/products/mascara.svg", "alt": "صورة توضيحية لكحل سائل ومحدد العيون", "alt_en": "Placeholder image for Sula Liquid Eyeliner & Kohl"}
+        {"src": "images/products/huda-baby-blush-duo.jpg", "alt": "علبة ثنائي أحمر الخدود Gum & Lychee من هدى بيوتي مع الحبتين", "alt_en": "Huda Beauty Baby Blush Duo in Gum & Lychee with both blushes"}
       ],
       "variants": [
-        {"id": "sula-eyeliner-kohl-default", "price": 2.500, "available": true}
-      ]
-    },
-    {
-      "id": "sula-gift-box",
-      "name": "بوكس هدايا سولا المتكامل",
-      "name_en": "Sula All-in-One Gift Box",
-      "category": "gifts",
-      "description": "بوكس جمال مختار من 13 قطعة، يضم روتيناً متكاملاً للوجه والشفاه والعيون، مغلّف بشكل أنيق للإهداء.",
-      "description_en": "A curated 13-piece beauty box featuring a complete routine of face, lip, and eye essentials beautifully wrapped for gifting.",
-      "featured": true,
-      "images": [
-        {"src": "images/products/gift-box.svg", "alt": "صورة توضيحية لبوكس هدايا سولا", "alt_en": "Placeholder image for the Sula All-in-One Gift Box"}
-      ],
-      "variants": [
-        {"id": "sula-gift-box-default", "price": 15.000, "available": true}
-      ]
-    },
-    {
-      "id": "sheglam-mascara",
-      "name": "ماسكارا SHEGLAM",
-      "name_en": "SHEGLAM Mascara",
-      "category": "eyes",
-      "description": "ماسكارا من SHEGLAM.",
-      "description_en": "Mascara by SHEGLAM.",
-      "featured": true,
-      "images": [
-        {"src": "images/products/sheglam-mascara.jpg", "alt": "علب ماسكارا SHEGLAM باللون النعناعي", "alt_en": "Mint SHEGLAM mascara boxes"}
-      ],
-      "variants": [
-        {"id": "sheglam-mascara-default", "price": 1.000, "available": true}
-      ]
-    },
-    {
-      "id": "rose-berry-essentials-kit",
-      "name": "طقم Rose Berry لأساسيات المكياج",
-      "name_en": "Rose Berry Makeup Essentials Kit",
-      "category": "gifts",
-      "description": "طقم يضم ماسكارا وأحمر شفاه وأحمر خدود.",
-      "description_en": "A kit with mascara, lipstick and blush.",
-      "featured": true,
-      "images": [
-        {"src": "images/products/rose-berry-essentials-kit.jpg", "alt": "علبة طقم Rose Berry مع ماسكارا وأحمر شفاه وأحمر خدود", "alt_en": "Rose Berry kit box with mascara, lipstick and blush"}
-      ],
-      "variants": [
-        {"id": "rose-berry-essentials-kit-default", "price": 5.800, "available": true}
-      ]
-    },
-    {
-      "id": "imagic-pro-colors-palette",
-      "name": "باليت Imagic Pro Colors",
-      "name_en": "Imagic Pro Colors Palette",
-      "category": "eyes",
-      "description": "باليت مكياج متعددة الألوان من Imagic Pro Colors.",
-      "description_en": "A multi-color makeup palette by Imagic Pro Colors.",
-      "featured": true,
-      "images": [
-        {"src": "images/products/imagic-pro-colors-palette.jpg", "alt": "باليت Imagic Pro Colors مفتوحة بألوان متعددة ومرآة", "alt_en": "Open Imagic Pro Colors palette with many shades and a mirror"}
-      ],
-      "variants": [
-        {"id": "imagic-pro-colors-palette-default", "price": 8.000, "available": true}
-      ]
-    },
-    {
-      "id": "mufe-ultra-hd-face-palette",
-      "name": "باليت Make Up For Ever Ultra HD لأساسيات الوجه",
-      "name_en": "Make Up For Ever Ultra HD Face Essentials Palette",
-      "category": "face",
-      "description": "باليت Ultra HD لأساسيات الوجه من Make Up For Ever.",
-      "description_en": "Ultra HD Face Essentials palette by Make Up For Ever.",
-      "featured": false,
-      "images": [
-        {"src": "images/products/mufe-ultra-hd-palette.jpg", "alt": "علبتا باليت Make Up For Ever Ultra HD لأساسيات الوجه", "alt_en": "Two boxed Make Up For Ever Ultra HD Face Essentials palettes"}
-      ],
-      "variants": [
-        {"id": "mufe-ultra-hd-face-palette-default", "price": null, "available": true}
-      ]
-    },
-    {
-      "id": "blush-compact",
-      "name": "أحمر خدود",
-      "name_en": "Blush Compact",
-      "category": "face",
-      "optionLabel": "الدرجة",
-      "optionLabel_en": "Shade",
-      "description": "أحمر خدود متوفر بثلاث درجات: 077 و001 و012.",
-      "description_en": "Blush available in three shades: 077, 001 and 012.",
-      "featured": false,
-      "images": [
-        {"src": "images/products/blush-compact-trio.jpg", "alt": "ثلاث علب أحمر خدود مفتوحة بالدرجات 077 و001 و012", "alt_en": "Three open blush compacts in shades 077, 001 and 012"}
-      ],
-      "variants": [
-        {"id": "blush-compact-077", "shade": "077", "shade_en": "077", "swatch": "#F68861", "swatchImage": "images/products/swatches/blush-compact-077.jpg", "price": null, "available": true},
-        {"id": "blush-compact-001", "shade": "001", "shade_en": "001", "swatch": "#FDB9D9", "swatchImage": "images/products/swatches/blush-compact-001.jpg", "price": null, "available": true},
-        {"id": "blush-compact-012", "shade": "012", "shade_en": "012", "swatch": "#D95C6A", "swatchImage": "images/products/swatches/blush-compact-012.jpg", "price": null, "available": true}
-      ]
-    },
-    {
-      "id": "huda-beauty-foundation",
-      "name": "كريم أساس Huda Beauty",
-      "name_en": "Huda Beauty Foundation",
-      "category": "face",
-      "optionLabel": "الدرجة",
-      "optionLabel_en": "Shade",
-      "description": "كريم أساس من Huda Beauty من مجموعتي Stay Blur وEasy Blur.",
-      "description_en": "Huda Beauty foundation from the Stay Blur and Easy Blur ranges.",
-      "featured": false,
-      "images": [
-        {"src": "images/products/huda-beauty-foundation.jpg", "alt": "خمس عبوات كريم أساس Huda Beauty Stay Blur وEasy Blur", "alt_en": "Five Huda Beauty Stay Blur and Easy Blur foundation bottles"}
-      ],
-      "variants": [
-        {"id": "huda-beauty-foundation-120", "shade": "Stay Blur 120#", "shade_en": "Stay Blur 120#", "swatch": "#D5A48B", "swatchImage": "images/products/swatches/huda-beauty-foundation-120.jpg", "price": null, "available": true},
-        {"id": "huda-beauty-foundation-150g", "shade": "Easy Blur Crème Brûlée 150G", "shade_en": "Easy Blur Crème Brûlée 150G", "swatch": "#DDB491", "swatchImage": "images/products/swatches/huda-beauty-foundation-150g.jpg", "price": null, "available": true},
-        {"id": "huda-beauty-foundation-220n", "shade": "Easy Blur Custard 220N", "shade_en": "Easy Blur Custard 220N", "swatch": "#E3BA8E", "swatchImage": "images/products/swatches/huda-beauty-foundation-220n.jpg", "price": null, "available": true},
-        {"id": "huda-beauty-foundation-100", "shade": "Stay Blur 100#", "shade_en": "Stay Blur 100#", "swatch": "#DCA88F", "swatchImage": "images/products/swatches/huda-beauty-foundation-100.jpg", "price": null, "available": true},
-        {"id": "huda-beauty-foundation-210b", "shade": "Easy Blur Chai 210B", "shade_en": "Easy Blur Chai 210B", "swatch": "#E2B78D", "swatchImage": "images/products/swatches/huda-beauty-foundation-210b.jpg", "price": null, "available": true}
-      ]
-    },
-    {
-      "id": "kiko-lip-gloss",
-      "name": "ملمع شفاه KIKO",
-      "name_en": "KIKO Lip Gloss",
-      "category": "lips",
-      "optionLabel": "الدرجة",
-      "optionLabel_en": "Shade",
-      "description": "ملمع شفاه من KIKO Milano متوفر بـ 12 درجة.",
-      "description_en": "KIKO Milano lip gloss in 12 shades.",
-      "featured": true,
-      "images": [
-        {"src": "images/products/kiko-lip-gloss.jpg", "alt": "اثنا عشر ملمع شفاه KIKO بدرجات مرقّمة", "alt_en": "Twelve numbered KIKO lip gloss shades"},
-        {"src": "images/products/kiko-lip-gloss-2.jpg", "alt": "ملمعات شفاه KIKO بدرجات وردية وحمراء", "alt_en": "KIKO lip glosses in pink and red shades"}
-      ],
-      "variants": [
-        {"id": "kiko-lip-gloss-13", "shade": "13", "shade_en": "13", "swatch": "#C22334", "swatchImage": "images/products/swatches/kiko-lip-gloss-13.jpg", "price": 1.000, "available": true},
-        {"id": "kiko-lip-gloss-18", "shade": "18", "shade_en": "18", "swatch": "#CA4E1F", "swatchImage": "images/products/swatches/kiko-lip-gloss-18.jpg", "price": 1.000, "available": true},
-        {"id": "kiko-lip-gloss-07", "shade": "07", "shade_en": "07", "swatch": "#DF543E", "swatchImage": "images/products/swatches/kiko-lip-gloss-07.jpg", "price": 1.000, "available": true},
-        {"id": "kiko-lip-gloss-20", "shade": "20", "shade_en": "20", "swatch": "#8B2508", "swatchImage": "images/products/swatches/kiko-lip-gloss-20.jpg", "price": 1.000, "available": true},
-        {"id": "kiko-lip-gloss-31", "shade": "31", "shade_en": "31", "swatch": "#BD7F6C", "swatchImage": "images/products/swatches/kiko-lip-gloss-31.jpg", "price": 1.000, "available": true},
-        {"id": "kiko-lip-gloss-10", "shade": "10", "shade_en": "10", "swatch": "#A7031B", "swatchImage": "images/products/swatches/kiko-lip-gloss-10.jpg", "price": 1.000, "available": true},
-        {"id": "kiko-lip-gloss-32", "shade": "32", "shade_en": "32", "swatch": "#B24021", "swatchImage": "images/products/swatches/kiko-lip-gloss-32.jpg", "price": 1.000, "available": true},
-        {"id": "kiko-lip-gloss-19", "shade": "19", "shade_en": "19", "swatch": "#DC521D", "swatchImage": "images/products/swatches/kiko-lip-gloss-19.jpg", "price": 1.000, "available": true},
-        {"id": "kiko-lip-gloss-05", "shade": "05", "shade_en": "05", "swatch": "#F6858A", "swatchImage": "images/products/swatches/kiko-lip-gloss-05.jpg", "price": 1.000, "available": true},
-        {"id": "kiko-lip-gloss-22", "shade": "22", "shade_en": "22", "swatch": "#CF0D03", "swatchImage": "images/products/swatches/kiko-lip-gloss-22.jpg", "price": 1.000, "available": true},
-        {"id": "kiko-lip-gloss-21", "shade": "21", "shade_en": "21", "swatch": "#8C3021", "swatchImage": "images/products/swatches/kiko-lip-gloss-21.jpg", "price": 1.000, "available": true},
-        {"id": "kiko-lip-gloss-04", "shade": "04", "shade_en": "04", "swatch": "#E77156", "swatchImage": "images/products/swatches/kiko-lip-gloss-04.jpg", "price": 1.000, "available": true}
+        {"id": "huda-baby-blush-duo-gum-lychee", "shade": "Gum & Lychee (Bubble Gum + Sunset Lychee)", "shade_en": "Gum & Lychee (Bubble Gum + Sunset Lychee)", "swatch": "#E06D80", "price": 4.400, "available": true},
+        {"id": "huda-baby-blush-duo-pink-peach", "shade": "Pink & Peach (Cotton Candy + Peach Sorbet)", "shade_en": "Pink & Peach (Cotton Candy + Peach Sorbet)", "swatch": "#EC656A", "price": 4.400, "available": true},
+        {"id": "huda-baby-blush-duo-intense-mocktail", "shade": "Intense Mocktail (Intense Guava + Black Cherry)", "shade_en": "Intense Mocktail (Intense Guava + Black Cherry)", "swatch": "#D93C65", "price": 4.400, "available": true},
+        {"id": "huda-baby-blush-duo-mild-mocktail", "shade": "Mild Mocktail (Strawberry Cream + Ube Cream)", "shade_en": "Mild Mocktail (Strawberry Cream + Ube Cream)", "swatch": "#D36891", "price": 4.400, "available": true}
       ]
     },
     {
       "id": "huda-liquid-matte-mousse",
-      "status": "draft",
-      "name": "أحمر شفاه سائل مطفي موس",
-      "name_en": "Liquid Matte Mousse Lip Colour",
+      "name": "ليكويد مات موس من هدى بيوتي",
+      "name_en": "Huda Beauty Liquid Matte Mousse",
       "category": "lips",
-      "description": "أحمر شفاه سائل بلمسة مطفية، مع مجموعة درجات ظاهرة في الصورة. اختاري درجتك بعد تأكيد الخيارات المتوفرة.",
-      "description_en": "Matte liquid lip colour, pictured in a range of shades. Select your shade once the available options are confirmed.",
-      "featured": false,
-      "images": [
-        {"src": "images/products/huda-liquid-matte-mousse.jpg", "alt": "أحمر شفاه سائل مطفي موس", "alt_en": "Liquid Matte Mousse Lip Colour"}
-      ],
-      "variants": [
-        {"id": "huda-liquid-matte-mousse-default", "price": 2.500, "available": false}
-      ]
-    },
-    {
-      "id": "rare-luminous-blush",
-      "status": "draft",
-      "name": "بلاشر بودرة بلمسة مضيئة",
-      "name_en": "Luminous Powder Blush",
-      "category": "face",
-      "description": "بلاشر بودرة بلمسة مضيئة لإضافة لون للخدود. تظهر في الصورة درجات متعددة، وتُؤكَّد الخيارات المتوفرة قبل الطلب.",
-      "description_en": "Luminous powder blush for adding colour to the cheeks. Multiple shades are pictured; available options must be confirmed before ordering.",
-      "featured": false,
-      "images": [
-        {"src": "images/products/rare-luminous-blush.jpg", "alt": "بلاشر بودرة بلمسة مضيئة", "alt_en": "Luminous Powder Blush"}
-      ],
-      "variants": [
-        {"id": "rare-luminous-blush-default", "price": 2.500, "available": false}
-      ]
-    },
-    {
-      "id": "daroge-eyeliner",
-      "name": "قلم كحل داروج",
-      "name_en": "Daroge Eyeliner Pencil",
-      "category": "eyes",
-      "description": "قلم كحل من داروج لتحديد العين، مقاوم للماء ولا يتلطخ. متوفر بثلاثة ألوان.",
-      "description_en": "Daroge eyeliner kohl pencil for defining the eyes, waterproof and smudge-proof. Available in three colours.",
-      "featured": false,
-      "images": [
-        {"src": "images/products/daroge-eyeliner.jpg", "alt": "قلم كحل داروج", "alt_en": "Daroge Eyeliner Pencil"}
-      ],
-      "variants": [
-        {"id": "daroge-eyeliner-black", "shade": "أسود", "shade_en": "Black", "swatch": "#1A1A1A", "price": 3.000, "available": true},
-        {"id": "daroge-eyeliner-nude", "shade": "بيج", "shade_en": "Nude", "swatch": "#E2B07E", "price": 3.000, "available": true},
-        {"id": "daroge-eyeliner-white", "shade": "أبيض", "shade_en": "White", "swatch": "#F7F7F5", "price": 3.000, "available": true}
-      ],
       "optionLabel": "اللون",
-      "optionLabel_en": "Colour"
-    },
-    {
-      "id": "superlasting-lip-duo",
-      "name": "أحمر شفاه ومحدد شفاه ٢ في ١",
-      "name_en": "Superlasting Lipstick & Liner Duo",
-      "category": "lips",
-      "description": "أحمر شفاه ومحدد شفاه في قلم واحد بطرفين، لتحديد الشفاه وإضافة اللون. متوفر بعدة درجات، ونؤكد معك الدرجة عبر واتساب.",
-      "description_en": "A dual-ended lipstick and lip liner in one pencil, for outlining lips and adding colour. Comes in several shades; we confirm your shade with you on WhatsApp.",
-      "featured": false,
-      "images": [
-        {"src": "images/products/superlasting-lip-duo.jpg", "alt": "أحمر شفاه ومحدد شفاه ٢ في ١", "alt_en": "Superlasting Lipstick & Liner Duo"}
-      ],
-      "variants": [
-        {"id": "superlasting-lip-duo-default", "price": 1.000, "available": true}
-      ]
-    },
-    {
-      "id": "benetint-lip-cheek",
-      "name": "تينت للشفاه والخدود",
-      "name_en": "Benetint Lip & Cheek Stain",
-      "category": "face",
-      "description": "تينت للشفاه والخدود لإضافة لمسة لون وردية طبيعية.",
-      "description_en": "A lip and cheek stain for a natural rosy touch of colour.",
-      "featured": false,
-      "images": [
-        {"src": "images/products/benetint-lip-cheek.jpg", "alt": "تينت للشفاه والخدود", "alt_en": "Benetint Lip & Cheek Stain"}
-      ],
-      "variants": [
-        {"id": "benetint-lip-cheek-default", "price": 1.000, "available": true}
-      ]
-    },
-    {
-      "id": "roseberry-brow-pen",
-      "name": "قلم تحديد الحواجب روز بيري",
-      "name_en": "Roseberry Brow Defining Pen",
-      "category": "eyes",
-      "description": "قلم لتحديد الحواجب ورسم خطوط دقيقة تشبه الشعيرات، مقاوم للماء. نؤكد معك الدرجة عبر واتساب.",
-      "description_en": "A waterproof brow pen for drawing fine, hair-like strokes. We confirm your shade with you on WhatsApp.",
-      "featured": false,
-      "images": [
-        {"src": "images/products/roseberry-brow-pen.jpg", "alt": "قلم تحديد الحواجب روز بيري", "alt_en": "Roseberry Brow Defining Pen"}
-      ],
-      "variants": [
-        {"id": "roseberry-brow-pen-default", "price": 1.000, "available": true}
-      ]
-    },
-    {
-      "id": "angled-detail-brush",
-      "name": "فرشاة تحديد مائلة",
-      "name_en": "Angled Detail Brush",
-      "category": "tools",
-      "description": "فرشاة مكياج برأس صغير مائل للتحديد والعمل على التفاصيل، مع مقبض وردي.",
-      "description_en": "A makeup brush with a small angled head for definition and detail work, finished with a pink handle.",
-      "featured": false,
-      "images": [
-        {"src": "images/products/angled-detail-brush.jpg", "alt": "فرشاة تحديد مائلة", "alt_en": "Angled Detail Brush"}
-      ],
-      "variants": [
-        {"id": "angled-detail-brush-default", "price": 1.000, "available": true}
-      ]
-    },
-    {
-      "id": "nose-contour-brush",
-      "name": "فرشاة تحديد الأنف",
-      "name_en": "Nose Contour Brush",
-      "category": "tools",
-      "description": "فرشاة لتوزيع ودمج الكونتور حول الأنف، بتصميم وردي.",
-      "description_en": "A pink-handled brush for applying and blending contour around the nose.",
-      "featured": false,
-      "images": [
-        {"src": "images/products/nose-contour-brush.jpg", "alt": "فرشاة تحديد الأنف", "alt_en": "Nose Contour Brush"}
-      ],
-      "variants": [
-        {"id": "nose-contour-brush-default", "price": 1.000, "available": true}
-      ]
-    },
-    {
-      "id": "foundation-brush",
-      "name": "فرشاة توزيع الفاونديشن",
-      "name_en": "Foundation Brush",
-      "category": "tools",
-      "description": "فرشاة لتوزيع الفاونديشن ودمجه على الوجه، بتصميم وردي.",
-      "description_en": "A pink-handled brush for applying and blending foundation on the face.",
-      "featured": false,
-      "images": [
-        {"src": "images/products/foundation-brush.jpg", "alt": "فرشاة توزيع الفاونديشن", "alt_en": "Foundation Brush"}
-      ],
-      "variants": [
-        {"id": "foundation-brush-default", "price": 1.000, "available": true}
-      ]
-    },
-    {
-      "id": "eyeshadow-blending-brush",
-      "name": "فرشاة دمج ظلال العيون",
-      "name_en": "Eyeshadow Blending Brush",
-      "category": "tools",
-      "description": "فرشاة برأس مستدير لدمج ظلال العيون وتنعيم الانتقالات بين الألوان، مع مقبض وردي.",
-      "description_en": "A rounded brush for blending eyeshadow and softening transitions between colours, with a pink handle.",
-      "featured": false,
-      "images": [
-        {"src": "images/products/eyeshadow-blending-brush.jpg", "alt": "فرشاة دمج ظلال العيون", "alt_en": "Eyeshadow Blending Brush"}
-      ],
-      "variants": [
-        {"id": "eyeshadow-blending-brush-default", "price": 1.000, "available": true}
-      ]
-    },
-    {
-      "id": "blush-blending-brush",
-      "name": "فرشاة دمج الروج",
-      "name_en": "Blush Blending Brush",
-      "category": "tools",
-      "description": "فرشاة صغيرة برأس مستدير لدمج الروج والبلاشر بنعومة، مع مقبض وردي.",
-      "description_en": "A small rounded brush for softly blending blush, with a pink handle.",
-      "featured": false,
-      "images": [
-        {"src": "images/products/blush-blending-brush.jpg", "alt": "فرشاة دمج الروج في علبتها الوردية", "alt_en": "Blush blending brush in its pink box"}
-      ],
-      "variants": [
-        {"id": "blush-blending-brush-default", "price": 1.000, "available": true}
-      ]
-    },
-    {
-      "id": "elf-camo-liquid-blush",
-      "name": "بلاشر سائل e.l.f. Camo",
-      "name_en": "e.l.f. Camo Liquid Blush",
-      "category": "face",
-      "description": "بلاشر سائل عالي التصبغ من e.l.f. بعدة درجات وردية. نؤكد معك الدرجة المتوفرة عبر واتساب.",
-      "description_en": "High-pigment liquid blush by e.l.f. in several pink shades. We confirm the available shade with you on WhatsApp.",
+      "optionLabel_en": "Shade",
+      "description": "موس شفاه بقوام خفيف يضفي لمسة نهائية مطفية وناعمة مع إحساس مخملي مريح. نوع التركيبة: موس شفاه، كريم شفاه، أحمر شفاه سائل. الحجم 7.5 مل.",
+      "description_en": "A lightweight lip mousse with a soft, matte finish and a comfortable velvety feel. Formula: lip mousse, lip cream, liquid lipstick. Size 7.5 ml.",
       "featured": true,
       "images": [
-        {"src": "images/products/elf-camo-liquid-blush.jpg", "alt": "بلاشرات e.l.f. Camo السائلة بدرجات وردية", "alt_en": "e.l.f. Camo liquid blushes in pink shades"}
+        {"src": "images/products/huda-liquid-matte-mousse.jpg", "alt": "ليكويد مات موس من هدى بيوتي مع علبته", "alt_en": "Huda Beauty Liquid Matte Mousse with its box"},
+        {"src": "images/products/huda-liquid-matte-mousse-shades-1.jpg", "alt": "درجات Berry Brown وBaby Pink وRosy Nude", "alt_en": "Shades Berry Brown, Baby Pink and Rosy Nude"},
+        {"src": "images/products/huda-liquid-matte-mousse-shades-2.jpg", "alt": "درجات Bombshell Pinky Brown وHoney Nude وMocha Mauve", "alt_en": "Shades Bombshell Pinky Brown, Honey Nude and Mocha Mauve"}
       ],
       "variants": [
-        {"id": "elf-camo-liquid-blush-default", "price": 1.000, "available": true}
+        {"id": "huda-liquid-matte-mousse-berry-brown", "shade": "Berry Brown", "shade_en": "Berry Brown", "swatch": "#936B70", "swatchImage": "images/products/swatches/huda-liquid-matte-mousse-berry-brown.jpg", "price": 2.500, "available": true},
+        {"id": "huda-liquid-matte-mousse-baby-pink", "shade": "Baby Pink", "shade_en": "Baby Pink", "swatch": "#D69FA6", "swatchImage": "images/products/swatches/huda-liquid-matte-mousse-baby-pink.jpg", "price": 2.500, "available": true},
+        {"id": "huda-liquid-matte-mousse-rosy-nude", "shade": "Rosy Nude", "shade_en": "Rosy Nude", "swatch": "#AC747A", "swatchImage": "images/products/swatches/huda-liquid-matte-mousse-rosy-nude.jpg", "price": 2.500, "available": true},
+        {"id": "huda-liquid-matte-mousse-bombshell-pinky-brown", "shade": "Bombshell Pinky Brown", "shade_en": "Bombshell Pinky Brown", "swatch": "#AC7C82", "swatchImage": "images/products/swatches/huda-liquid-matte-mousse-bombshell-pinky-brown.jpg", "price": 2.500, "available": true},
+        {"id": "huda-liquid-matte-mousse-honey-nude", "shade": "Honey Nude", "shade_en": "Honey Nude", "swatch": "#B98986", "swatchImage": "images/products/swatches/huda-liquid-matte-mousse-honey-nude.jpg", "price": 2.500, "available": true},
+        {"id": "huda-liquid-matte-mousse-mocha-mauve", "shade": "Mocha Mauve", "shade_en": "Mocha Mauve", "swatch": "#9A6E75", "swatchImage": "images/products/swatches/huda-liquid-matte-mousse-mocha-mauve.jpg", "price": 2.500, "available": true}
       ]
     },
     {
-      "id": "rhode-peptide-lip-tint",
-      "name": "قلوس rhode Peptide Lip Tint",
-      "name_en": "rhode Peptide Lip Tint",
-      "category": "lips",
-      "description": "بلسم شفاه ملون بالببتيدات من rhode، متوفر بأربع درجات. نؤكد معك الدرجة عبر واتساب.",
-      "description_en": "Tinted peptide lip balm by rhode, available in four shades. We confirm your shade with you on WhatsApp.",
-      "featured": true,
-      "images": [
-        {"src": "images/products/rhode-peptide-lip-tint.jpg", "alt": "علب rhode Peptide Lip Tint بأربع درجات", "alt_en": "rhode Peptide Lip Tint boxes in four shades"}
-      ],
-      "variants": [
-        {"id": "rhode-peptide-lip-tint-default", "price": 1.000, "available": true}
-      ]
-    },
-    {
-      "id": "rhode-pocket-blush",
-      "name": "بلاشر rhode",
-      "name_en": "rhode Blush",
+      "id": "huda-fauxfilter-color-corrector",
+      "name": "مصحح الألوان #FauxFilter من هدى بيوتي",
+      "name_en": "Huda Beauty #FauxFilter Color Corrector",
       "category": "face",
       "optionLabel": "اللون",
       "optionLabel_en": "Shade",
-      "description": "بلاشر كريمي من rhode بأربع درجات.",
-      "description_en": "Creamy blush by rhode in four shades.",
+      "description": "مصحح هدى بيوتي مصمم لتعديل الهالات السوداء والتصبغات وتوحيد لون منطقة أسفل العين قبل الكونسيلر.",
+      "description_en": "Huda Beauty corrector made to neutralise dark circles and pigmentation and even out the under-eye area before concealer.",
       "featured": true,
       "images": [
-        {"src": "images/products/rhode-pocket-blush.jpg", "alt": "علب بلاشر rhode بدرجات freckle وtoasted teddy وspicy marg وpiggy", "alt_en": "rhode blush boxes in freckle, toasted teddy, spicy marg and piggy"}
+        {"src": "images/products/huda-fauxfilter-color-corrector.jpg", "alt": "مصحح الألوان #FauxFilter من هدى بيوتي مع الفرشاة", "alt_en": "Huda Beauty #FauxFilter Color Corrector with its applicator"},
+        {"src": "images/products/huda-fauxfilter-color-corrector-swatches.jpg", "alt": "تجربة درجتي Peach light وCherry light على اليد", "alt_en": "Peach light and Cherry light swatched on the hand"}
       ],
       "variants": [
-        {"id": "rhode-pocket-blush-freckle", "shade": "freckle", "shade_en": "freckle", "swatch": "#B95E7E", "swatchImage": "images/products/swatches/rhode-pocket-blush-freckle.jpg", "price": 1.000, "available": true},
-        {"id": "rhode-pocket-blush-toasted-teddy", "shade": "toasted teddy", "shade_en": "toasted teddy", "swatch": "#72293F", "swatchImage": "images/products/swatches/rhode-pocket-blush-toasted-teddy.jpg", "price": 1.000, "available": true},
-        {"id": "rhode-pocket-blush-spicy-marg", "shade": "spicy marg", "shade_en": "spicy marg", "swatch": "#E14363", "swatchImage": "images/products/swatches/rhode-pocket-blush-spicy-marg.jpg", "price": 1.000, "available": true},
-        {"id": "rhode-pocket-blush-piggy", "shade": "piggy", "shade_en": "piggy", "swatch": "#9D5271", "swatchImage": "images/products/swatches/rhode-pocket-blush-piggy.jpg", "price": 1.000, "available": true}
+        {"id": "huda-fauxfilter-color-corrector-peach-light", "shade": "Peach light", "shade_en": "Peach light", "swatch": "#E6A282", "swatchImage": "images/products/swatches/huda-fauxfilter-color-corrector-peach-light.jpg", "price": 3.500, "available": true},
+        {"id": "huda-fauxfilter-color-corrector-cherry-light", "shade": "Cherry light", "shade_en": "Cherry light", "swatch": "#DE9B7B", "swatchImage": "images/products/swatches/huda-fauxfilter-color-corrector-cherry-light.jpg", "price": 3.500, "available": true}
       ]
     },
     {
-      "id": "note-real-look-mascara",
-      "name": "ماسكارا NOTE Real Look",
-      "name_en": "NOTE Real Look Mascara",
-      "category": "eyes",
-      "description": "ماسكارا Real Look من NOTE لرموش أطول وأكثف.",
-      "description_en": "Real Look mascara by NOTE for longer, fuller-looking lashes.",
-      "featured": false,
-      "images": [
-        {"src": "images/products/note-real-look-mascara.jpg", "alt": "ماسكارا NOTE Real Look مع علبتها", "alt_en": "NOTE Real Look mascara with its box"}
-      ],
-      "variants": [
-        {"id": "note-real-look-mascara-default", "price": 1.000, "available": true}
-      ]
-    },
-    {
-      "id": "mini-matte-lipstick-set",
-      "name": "علبة ٦ أحمر شفاه ميني مطفي",
-      "name_en": "Mini Matte Lipstick Set (6 pieces)",
+      "id": "huda-faux-filler-lip-gloss",
+      "name": "قلوس Faux Filler من هدى بيوتي",
+      "name_en": "Huda Beauty Faux Filler Extra Shine Lip Gloss",
       "category": "lips",
-      "description": "علبة صغيرة فيها ٦ أحمر شفاه مطفي بحجم ميني، مناسبة للشنطة والهدايا.",
-      "description_en": "A small case of 6 mini matte lipsticks, handy for your bag or as a gift.",
-      "featured": false,
+      "optionLabel": "اللون",
+      "optionLabel_en": "Shade",
+      "description": "أشهر قلوس من هدى بيوتي هو FAUX FILLER Extra Shine Lip Gloss، وهو ملمّع شفاه عالي اللمعان بتركيبة ترطيب وتعبئة بصرية (تأثير فيلر بدون وخز).",
+      "description_en": "Huda Beauty's best-known gloss, FAUX FILLER Extra Shine Lip Gloss: a high-shine gloss with a hydrating formula that makes lips look fuller (a filler effect with no tingle).",
+      "featured": true,
       "images": [
-        {"src": "images/products/mini-matte-lipstick-set.jpg", "alt": "علبة برتقالية فيها ستة أحمر شفاه ميني مطفي", "alt_en": "Orange case holding six mini matte lipsticks"}
+        {"src": "images/products/huda-faux-filler-lip-gloss.jpg", "alt": "قلوس Faux Filler من هدى بيوتي مع الفرشاة", "alt_en": "Huda Beauty Faux Filler lip gloss with its applicator"},
+        {"src": "images/products/huda-faux-filler-lip-gloss-shades.jpg", "alt": "درجات Honey وFoxy وGlassy وSugar Baby وBombshell وCoco", "alt_en": "Shades Honey, Foxy, Glassy, Sugar Baby, Bombshell and Coco"}
       ],
       "variants": [
-        {"id": "mini-matte-lipstick-set-default", "price": 1.000, "available": true}
+        {"id": "huda-faux-filler-lip-gloss-honey", "shade": "Honey", "shade_en": "Honey", "swatch": "#E19E7F", "swatchImage": "images/products/swatches/huda-faux-filler-lip-gloss-honey.jpg", "price": 2.800, "available": true},
+        {"id": "huda-faux-filler-lip-gloss-foxy", "shade": "Foxy", "shade_en": "Foxy", "swatch": "#C46C66", "swatchImage": "images/products/swatches/huda-faux-filler-lip-gloss-foxy.jpg", "price": 2.800, "available": true},
+        {"id": "huda-faux-filler-lip-gloss-glassy", "shade": "Glassy", "shade_en": "Glassy", "swatch": "#DEDEDA", "swatchImage": "images/products/swatches/huda-faux-filler-lip-gloss-glassy.jpg", "price": 2.800, "available": true},
+        {"id": "huda-faux-filler-lip-gloss-sugar-baby", "shade": "Sugar Baby", "shade_en": "Sugar Baby", "swatch": "#E77AA8", "swatchImage": "images/products/swatches/huda-faux-filler-lip-gloss-sugar-baby.jpg", "price": 2.800, "available": true},
+        {"id": "huda-faux-filler-lip-gloss-bombshell", "shade": "Bombshell", "shade_en": "Bombshell", "swatch": "#CB5355", "swatchImage": "images/products/swatches/huda-faux-filler-lip-gloss-bombshell.jpg", "price": 2.800, "available": true},
+        {"id": "huda-faux-filler-lip-gloss-coco", "shade": "Coco", "shade_en": "Coco", "swatch": "#703231", "swatchImage": "images/products/swatches/huda-faux-filler-lip-gloss-coco.jpg", "price": 2.800, "available": true}
       ]
     },
     {
-      "id": "brow-lash-brush",
-      "name": "فرشاة الحواجب والرموش ٢ في ١",
-      "name_en": "2-in-1 Eyebrow & Eyelash Brush",
-      "category": "tools",
-      "description": "فرشاة بطرفين: طرف مائل لتحديد الحواجب وطرف مسكرة لتمشيط الحواجب والرموش.",
-      "description_en": "Dual-ended brush: an angled tip for defining brows and a spoolie for brushing brows and lashes.",
-      "featured": false,
+      "id": "got2b-glued-spiking-glue",
+      "name": "جل تثبيت göt2b glued",
+      "name_en": "göt2b glued Styling Spiking Glue",
+      "category": "hair",
+      "description": "جل تثبيت göt2b glued Styling Spiking Glue بثبات فائق (Screaming hold)، مقاوم للماء. الحجم 35 غ.",
+      "description_en": "göt2b glued Styling Spiking Glue with Screaming hold. Water resistant. Size 35 g.",
+      "featured": true,
       "images": [
-        {"src": "images/products/brow-lash-brush.jpg", "alt": "فرشاة الحواجب والرموش في غلافها", "alt_en": "Eyebrow and eyelash brush in its pack"}
+        {"src": "images/products/got2b-glued-spiking-glue.jpg", "alt": "أنبوب جل göt2b glued الأصفر مع عينة من الجل الشفاف", "alt_en": "Yellow göt2b glued tube with a swatch of the clear gel"}
       ],
       "variants": [
-        {"id": "brow-lash-brush-default", "price": 1.000, "available": true}
+        {"id": "got2b-glued-spiking-glue-default", "price": 2.800, "available": true}
       ]
     },
     {
-      "id": "flormar-nail-care",
-      "name": "معالجات أظافر Flormar",
-      "name_en": "Flormar Nail Care",
-      "category": "nails",
-      "optionLabel": "النوع",
-      "optionLabel_en": "Type",
-      "description": "معالجات أظافر من Flormar: ضد التكسر، لتطويل الأظافر، أو عناية كاملة ٤ في ١.",
-      "description_en": "Flormar nail treatments: anti-breakage, growth, or 4-in-1 complete care.",
-      "featured": false,
+      "id": "huda-easy-bake-pressed-powder",
+      "name": "بودرة إيزي بيك المضغوطة من هدى بيوتي",
+      "name_en": "Huda Beauty Easy Bake Pressed Powder",
+      "category": "face",
+      "optionLabel": "اللون",
+      "optionLabel_en": "Shade",
+      "description": "بودرة هدى بيوتي المضغوطة إيزي بيك لتثبيت المكياج وتنعيم البشرة بلمسة مطفية مخملية.",
+      "description_en": "Huda Beauty Easy Bake pressed powder to set your makeup and smooth the skin with a soft, velvety matte finish.",
+      "featured": true,
       "images": [
-        {"src": "images/products/flormar-nail-care.jpg", "alt": "معالجات أظافر Flormar الثلاثة في علبها", "alt_en": "Three Flormar nail treatments in their boxes"}
+        {"src": "images/products/huda-easy-bake-pressed-powder.jpg", "alt": "بودرة إيزي بيك المضغوطة بدرجة Pound Cake مع علبتها", "alt_en": "Easy Bake Pressed Powder in Pound Cake with its box"},
+        {"src": "images/products/huda-easy-bake-pressed-powder-shades.jpg", "alt": "درجات Peach Cupcake وCherry Blossom Cake وPound Cake وSugar Cookie Translucent", "alt_en": "Shades Peach Cupcake, Cherry Blossom Cake, Pound Cake and Sugar Cookie Translucent"}
       ],
       "variants": [
-        {"id": "flormar-nail-care-no-more-breaks", "shade": "No More Breaks (ضد التكسر)", "shade_en": "No More Breaks (anti-breakage)", "price": 1.000, "available": true},
-        {"id": "flormar-nail-care-max-growth", "shade": "Max Growth (لتطويل الأظافر)", "shade_en": "Max Growth (nail growth)", "price": 1.000, "available": true},
-        {"id": "flormar-nail-care-complete-care", "shade": "4 in 1 Complete Care (عناية كاملة)", "shade_en": "4 in 1 Complete Care", "price": 1.000, "available": true}
+        {"id": "huda-easy-bake-pressed-powder-peach-cupcake", "shade": "Peach Cupcake", "shade_en": "Peach Cupcake", "swatch": "#F0BD9C", "swatchImage": "images/products/swatches/huda-easy-bake-pressed-powder-peach-cupcake.jpg", "price": 4.000, "available": true},
+        {"id": "huda-easy-bake-pressed-powder-cherry-blossom-cake", "shade": "Cherry Blossom Cake", "shade_en": "Cherry Blossom Cake", "swatch": "#F1C9C9", "swatchImage": "images/products/swatches/huda-easy-bake-pressed-powder-cherry-blossom-cake.jpg", "price": 4.000, "available": true},
+        {"id": "huda-easy-bake-pressed-powder-pound-cake", "shade": "Pound Cake", "shade_en": "Pound Cake", "swatch": "#EDD1B2", "swatchImage": "images/products/swatches/huda-easy-bake-pressed-powder-pound-cake.jpg", "price": 4.000, "available": true},
+        {"id": "huda-easy-bake-pressed-powder-sugar-cookie-translucent", "shade": "Sugar Cookie Translucent", "shade_en": "Sugar Cookie Translucent", "swatch": "#E1E1E3", "swatchImage": "images/products/swatches/huda-easy-bake-pressed-powder-sugar-cookie-translucent.jpg", "price": 4.000, "available": true}
+      ]
+    },
+    {
+      "id": "elizabeth-helen-makeup-fixer-spray",
+      "name": "بخاخ مثبت مكياج محمود سعيد (Elizabeth Helen)",
+      "name_en": "Elizabeth Helen Make-Up Fixer Spray",
+      "category": "face",
+      "description": "بخاخ مثبت مكياج من Elizabeth Helen بفيتامين هـ وخلاصة الصبار.",
+      "description_en": "Elizabeth Helen make-up fixer spray with vitamin E and aloe vera extract.",
+      "featured": true,
+      "images": [
+        {"src": "images/products/elizabeth-helen-makeup-fixer-spray.jpg", "alt": "عبوة بخاخ مثبت المكياج Elizabeth Helen الخضراء والذهبية", "alt_en": "Green and gold Elizabeth Helen make-up fixer spray can"}
+      ],
+      "variants": [
+        {"id": "elizabeth-helen-makeup-fixer-spray-default", "price": 5.000, "available": true}
+      ]
+    },
+    {
+      "id": "huda-lip-contour-stain",
+      "name": "قلم تحديد وتنت الشفاه Lip Contour Stain من هدى بيوتي",
+      "name_en": "Huda Beauty Lip Contour Stain",
+      "category": "lips",
+      "optionLabel": "اللون",
+      "optionLabel_en": "Shade",
+      "description": "قلم هجين يجمع بين تحديد الشفاه وصبغة (تنت) بلمسة مطفية طبيعية وثبات يُروَّج له حتى 12 ساعة.",
+      "description_en": "A hybrid pen that combines lip liner and lip stain, with a natural matte finish and wear promoted as up to 12 hours.",
+      "featured": true,
+      "images": [
+        {"src": "images/products/huda-lip-contour-stain.jpg", "alt": "قلم Lip Contour Stain من هدى بيوتي مع خط من اللون", "alt_en": "Huda Beauty Lip Contour Stain pen with a stroke of colour"},
+        {"src": "images/products/huda-lip-contour-stain-shades.jpg", "alt": "ثماني درجات من Lip Contour Stain بأسمائها", "alt_en": "Eight Lip Contour Stain shades with their names"}
+      ],
+      "variants": [
+        {"id": "huda-lip-contour-stain-baby-pink", "shade": "Baby Pink", "shade_en": "Baby Pink", "swatch": "#FBBBC4", "price": 2.500, "available": true},
+        {"id": "huda-lip-contour-stain-rosewood", "shade": "Rosewood", "shade_en": "Rosewood", "swatch": "#E58A93", "price": 2.500, "available": true},
+        {"id": "huda-lip-contour-stain-toasty-brown", "shade": "Toasty Brown", "shade_en": "Toasty Brown", "swatch": "#88523D", "price": 2.500, "available": true},
+        {"id": "huda-lip-contour-stain-soft-nude", "shade": "Soft Nude", "shade_en": "Soft Nude", "swatch": "#BA805D", "price": 2.500, "available": true},
+        {"id": "huda-lip-contour-stain-warm-brown", "shade": "Warm Brown", "shade_en": "Warm Brown", "swatch": "#9B4D40", "price": 2.500, "available": true},
+        {"id": "huda-lip-contour-stain-cinnamon", "shade": "Cinnamon", "shade_en": "Cinnamon", "swatch": "#89373B", "price": 2.500, "available": true},
+        {"id": "huda-lip-contour-stain-rich-brown", "shade": "Rich Brown", "shade_en": "Rich Brown", "swatch": "#5D3E31", "price": 2.500, "available": true},
+        {"id": "huda-lip-contour-stain-cherry-red", "shade": "Cherry Red", "shade_en": "Cherry Red", "swatch": "#922224", "price": 2.500, "available": true}
       ]
     }
   ]

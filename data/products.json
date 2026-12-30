@@ -87,12 +87,12 @@
         {"src": "images/products/huda-faux-filler-lip-gloss-shades.jpg", "alt": "درجات Honey وFoxy وGlassy وSugar Baby وBombshell وCoco", "alt_en": "Shades Honey, Foxy, Glassy, Sugar Baby, Bombshell and Coco"}
       ],
       "variants": [
-        {"id": "huda-faux-filler-lip-gloss-honey", "shade": "Honey", "shade_en": "Honey", "swatch": "#E19E7F", "swatchImage": "images/products/swatches/huda-faux-filler-lip-gloss-honey.jpg", "price": 2.800, "available": true},
-        {"id": "huda-faux-filler-lip-gloss-foxy", "shade": "Foxy", "shade_en": "Foxy", "swatch": "#C46C66", "swatchImage": "images/products/swatches/huda-faux-filler-lip-gloss-foxy.jpg", "price": 2.800, "available": true},
-        {"id": "huda-faux-filler-lip-gloss-glassy", "shade": "Glassy", "shade_en": "Glassy", "swatch": "#DEDEDA", "swatchImage": "images/products/swatches/huda-faux-filler-lip-gloss-glassy.jpg", "price": 2.800, "available": true},
-        {"id": "huda-faux-filler-lip-gloss-sugar-baby", "shade": "Sugar Baby", "shade_en": "Sugar Baby", "swatch": "#E77AA8", "swatchImage": "images/products/swatches/huda-faux-filler-lip-gloss-sugar-baby.jpg", "price": 2.800, "available": true},
-        {"id": "huda-faux-filler-lip-gloss-bombshell", "shade": "Bombshell", "shade_en": "Bombshell", "swatch": "#CB5355", "swatchImage": "images/products/swatches/huda-faux-filler-lip-gloss-bombshell.jpg", "price": 2.800, "available": true},
-        {"id": "huda-faux-filler-lip-gloss-coco", "shade": "Coco", "shade_en": "Coco", "swatch": "#703231", "swatchImage": "images/products/swatches/huda-faux-filler-lip-gloss-coco.jpg", "price": 2.800, "available": true}
+        {"id": "huda-faux-filler-lip-gloss-honey", "shade": "Honey", "shade_en": "Honey", "swatch": "#F4A87F", "swatchImage": "images/products/swatches/huda-faux-filler-lip-gloss-honey.jpg", "price": 2.800, "available": true},
+        {"id": "huda-faux-filler-lip-gloss-foxy", "shade": "Foxy", "shade_en": "Foxy", "swatch": "#D87064", "swatchImage": "images/products/swatches/huda-faux-filler-lip-gloss-foxy.jpg", "price": 2.800, "available": true},
+        {"id": "huda-faux-filler-lip-gloss-glassy", "shade": "Glassy", "shade_en": "Glassy", "swatch": "#E9E9E3", "swatchImage": "images/products/swatches/huda-faux-filler-lip-gloss-glassy.jpg", "price": 2.800, "available": true},
+        {"id": "huda-faux-filler-lip-gloss-sugar-baby", "shade": "Sugar Baby", "shade_en": "Sugar Baby", "swatch": "#F37CB0", "swatchImage": "images/products/swatches/huda-faux-filler-lip-gloss-sugar-baby.jpg", "price": 2.800, "available": true},
+        {"id": "huda-faux-filler-lip-gloss-bombshell", "shade": "Bombshell", "shade_en": "Bombshell", "swatch": "#E15D59", "swatchImage": "images/products/swatches/huda-faux-filler-lip-gloss-bombshell.jpg", "price": 2.800, "available": true},
+        {"id": "huda-faux-filler-lip-gloss-coco", "shade": "Coco", "shade_en": "Coco", "swatch": "#7C3534", "swatchImage": "images/products/swatches/huda-faux-filler-lip-gloss-coco.jpg", "price": 2.800, "available": true}
       ]
     },
     {
@@ -169,6 +169,29 @@
         {"id": "huda-lip-contour-stain-cinnamon", "shade": "Cinnamon", "shade_en": "Cinnamon", "swatch": "#89373B", "price": 2.500, "available": true},
         {"id": "huda-lip-contour-stain-rich-brown", "shade": "Rich Brown", "shade_en": "Rich Brown", "swatch": "#5D3E31", "price": 2.500, "available": true},
         {"id": "huda-lip-contour-stain-cherry-red", "shade": "Cherry Red", "shade_en": "Cherry Red", "swatch": "#922224", "price": 2.500, "available": true}
+      ]
+    },
+    {
+      "id": "huda-blush-filter-liquid-blush",
+      "name": "بلاشر هدى بيوتي كريمي (Blush Filter)",
+      "name_en": "Huda Beauty Blush Filter Liquid Blush",
+      "category": "face",
+      "optionLabel": "اللون",
+      "optionLabel_en": "Shade",
+      "description": "بلشر هدى بيوتي للخدود سائل خفيف الوزن، مع لون قابل للبناء ولآلئ دقيقة مطحونة بدقة، للحصول على توهج ناعم التركيز وعالي التأثير.",
+      "description_en": "Huda Beauty lightweight liquid cheek blush with buildable colour and finely milled micro-pearls for a soft-focus, high-impact glow.",
+      "featured": true,
+      "images": [
+        {"src": "images/products/huda-blush-filter-liquid-blush.jpg", "alt": "بلاشر Blush Filter السائل من هدى بيوتي مع الفرشاة", "alt_en": "Huda Beauty Blush Filter liquid blush with its applicator"},
+        {"src": "images/products/huda-blush-filter-liquid-blush-shades.jpg", "alt": "درجات Strawberry Cream وUbe Cream وSunset Lychee وBubblegum وCotton Candy وIntense Guava", "alt_en": "Shades Strawberry Cream, Ube Cream, Sunset Lychee, Bubblegum, Cotton Candy and Intense Guava"}
+      ],
+      "variants": [
+        {"id": "huda-blush-filter-liquid-blush-strawberry-cream", "shade": "Strawberry Cream", "shade_en": "Strawberry Cream", "swatch": "#86122A", "swatchImage": "images/products/swatches/huda-blush-filter-liquid-blush-strawberry-cream.jpg", "price": 3.000, "available": true},
+        {"id": "huda-blush-filter-liquid-blush-ube-cream", "shade": "Ube Cream", "shade_en": "Ube Cream", "swatch": "#E89BD2", "swatchImage": "images/products/swatches/huda-blush-filter-liquid-blush-ube-cream.jpg", "price": 3.000, "available": true},
+        {"id": "huda-blush-filter-liquid-blush-sunset-lychee", "shade": "Sunset Lychee", "shade_en": "Sunset Lychee", "swatch": "#FC6050", "swatchImage": "images/products/swatches/huda-blush-filter-liquid-blush-sunset-lychee.jpg", "price": 3.000, "available": true},
+        {"id": "huda-blush-filter-liquid-blush-bubblegum", "shade": "Bubblegum", "shade_en": "Bubblegum", "swatch": "#FD6694", "swatchImage": "images/products/swatches/huda-blush-filter-liquid-blush-bubblegum.jpg", "price": 3.000, "available": true},
+        {"id": "huda-blush-filter-liquid-blush-cotton-candy", "shade": "Cotton Candy", "shade_en": "Cotton Candy", "swatch": "#EE7472", "swatchImage": "images/products/swatches/huda-blush-filter-liquid-blush-cotton-candy.jpg", "price": 3.000, "available": true},
+        {"id": "huda-blush-filter-liquid-blush-intense-guava", "shade": "Intense Guava", "shade_en": "Intense Guava", "swatch": "#E5014A", "swatchImage": "images/products/swatches/huda-blush-filter-liquid-blush-intense-guava.jpg", "price": 3.000, "available": true}
       ]
     }
   ]

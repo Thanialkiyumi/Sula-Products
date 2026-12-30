@@ -180,9 +180,9 @@
     function update() {
       var summary = S.priceSummary(product);
       priceNode.textContent = "";
-      if (selected && selected.priceBaisa !== null) priceNode.appendChild(S.priceEl(selected.priceBaisa));
-      else if (summary && summary.varies) { priceNode.appendChild(document.createTextNode(t("price.from"))); priceNode.appendChild(S.priceEl(summary.min)); }
-      else if (summary) priceNode.appendChild(S.priceEl(summary.min));
+      if (selected && selected.priceBaisa !== null) priceNode.appendChild(S.priceEl(selected.priceBaisa, null, selected.wasBaisa));
+      else if (summary && summary.varies) { priceNode.appendChild(document.createTextNode(t("price.from"))); priceNode.appendChild(S.priceEl(summary.min, null, summary.wasMin)); }
+      else if (summary) priceNode.appendChild(S.priceEl(summary.min, null, summary.wasMin));
 
       selectedName.textContent = selected ? (selected.shade || "") : t("product.notChosen");
 

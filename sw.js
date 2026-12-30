@@ -2,7 +2,7 @@
    Pages and product data always try the internet first, so prices are
    never stale; the saved copy is only used when there is no connection.
    Change VERSION when you want every phone to drop its saved copy. */
-var VERSION = "sula-v2";
+var VERSION = "sula-v3";
 var CORE = [
   "./", "index.html", "products.html", "product.html", "cart.html",
   "assets/css/styles.css",

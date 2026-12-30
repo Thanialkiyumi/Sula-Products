@@ -80,7 +80,7 @@
           el("h3", null, [el("a", { href: S.productUrl(p), text: p.name })]),
           el("p", { className: "line-meta" }, [
             v.shade ? p.optionLabel + ": " + v.shade + " · " : "",
-            t("cart.unitPrice"), S.priceEl(v.priceBaisa)
+            t("cart.unitPrice"), S.priceEl(v.priceBaisa, null, v.wasBaisa)
           ]),
           el("div", { className: "line-actions" }, [
             el("div", { className: "qty" }, [
@@ -288,6 +288,7 @@
         out.push("   " + t("msg.productId") + p.id);
         out.push("   " + t("msg.variantId") + v.id);
         out.push("   " + t("msg.qty") + line.item.qty + " × " + S.formatBaisa(v.priceBaisa) + " = " + S.formatBaisa(line.lineBaisa));
+        if (v.wasBaisa) out.push("   " + t("msg.discount", { was: S.formatBaisa(v.wasBaisa), n: S.discountPercent(v.priceBaisa, v.wasBaisa) }));
       });
       out.push("");
       out.push(t("msg.subtotal") + S.formatBaisa(subtotal));

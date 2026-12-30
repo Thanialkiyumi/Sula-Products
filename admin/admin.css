@@ -178,3 +178,9 @@ input[type=color] { width: 52px; height: 44px; padding: 2px; border: 1.5px solid
 .modal-actions { display: flex; gap: 10px; flex-wrap: wrap; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* Discounts */
+.badge-sale { background: var(--pink); color: #fff; }
+.discount-box { border: 1.5px dashed var(--line); border-radius: 12px; padding: 6px 14px; margin-bottom: 14px; }
+.discount-box.on { border-color: var(--pink); background: #FFF9FB; padding-bottom: 4px; }
+.sale-input { border-color: var(--pink) !important; }

@@ -1641,3 +1641,9 @@ html[lang="en"] .footer-head { text-transform: uppercase; letter-spacing: 0.1em;
   line-height: 1;
   cursor: pointer;
 }
+
+/* ---------- Discounts ("oldPrice" in products.json) ---------- */
+.price-pair { display: inline-flex; align-items: baseline; flex-wrap: wrap; gap: 2px 8px; }
+.price-now { color: var(--pink-dark, #A91F57); }
+.price-was { color: var(--ink-soft); font-weight: 500; font-size: 0.85em; text-decoration-thickness: 1.5px; }
+.badge.badge-sale { background: var(--pink, #D1306F); color: #fff; }

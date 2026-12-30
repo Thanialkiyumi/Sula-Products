@@ -36,6 +36,9 @@
       confirmOne: "سيتم الإبقاء على الخيار الأول فقط وحذف البقية. متابعة؟", yes: "نعم",
       errName: "اكتبي اسم المنتج بالعربي.", errPrice: "اكتبي السعر بالأرقام (مثال 3.500) أو اختاري «السعر يُحدد لاحقاً».",
       errShade: "اكتبي اسم كل لون أو نوع.", errCategory: "اختاري القسم.",
+      discountOn: "عليه خصم (تخفيض)", discountHint: "اكتبي السعر الأصلي في «السعر»، والسعر الجديد في «السعر بعد الخصم». يظهر السعر الأصلي في المتجر مشطوباً.",
+      salePrice: "السعر بعد الخصم (ر.ع.)", salePh: "مثال: 3.000", percentLabel: "أو خصم بالنسبة لكل الألوان", percentPh: "مثال: 20", applyPercent: "تطبيق %",
+      errSale: "السعر بعد الخصم يجب أن يكون أقل من السعر الأصلي.", errSaleMissing: "اكتبي السعر بعد الخصم، أو ألغي علامة «عليه خصم».", onSale: "خصم {n}%",
       saving: "جارٍ الحفظ…", savedWait: "تم الحفظ. سيظهر التغيير في المتجر خلال دقيقة أو دقيقتين…",
       live: "تم! التغيير ظاهر الآن في المتجر.", liveSlow: "تم الحفظ. قد يتأخر ظهور التغيير قليلاً، حدّثي صفحة المتجر بعد قليل.",
       nothingChanged: "لا توجد تغييرات للحفظ.",
@@ -87,6 +90,9 @@
       confirmOne: "Only the first option will be kept and the others removed. Continue?", yes: "Yes",
       errName: "Type the product name in Arabic.", errPrice: "Type the price in numbers (e.g. 3.500) or tick “Price to be confirmed”.",
       errShade: "Type a name for every shade or type.", errCategory: "Choose a category.",
+      discountOn: "On sale (discount)", discountHint: "Type the normal price in “Price” and the new price in “Sale price”. The shop shows the normal price crossed out.",
+      salePrice: "Sale price (OMR)", salePh: "e.g. 3.000", percentLabel: "Or a percentage off every shade", percentPh: "e.g. 20", applyPercent: "Apply %",
+      errSale: "The sale price must be lower than the normal price.", errSaleMissing: "Type the sale price, or untick “On sale”.", onSale: "{n}% off",
       saving: "Saving…", savedWait: "Saved. The shop will show it in a minute or two…",
       live: "Done! The change is live in the shop.", liveSlow: "Saved. It may take a little longer to show; refresh the shop in a moment.",
       nothingChanged: "Nothing to save.",
@@ -370,6 +376,12 @@
     return lo === hi ? money(lo) : Number(lo).toFixed(3) + " – " + money(hi);
   }
 
+  function salePercent(p) {
+    return p.variants.reduce(function (m, v) {
+      return typeof v.oldPrice === "number" && typeof v.price === "number" && v.oldPrice > v.price ? Math.max(m, Math.round((1 - v.price / v.oldPrice) * 100)) : m;
+    }, 0);
+  }
+
   function productList() {
     var data = state.data;
     var q = state.query.trim().toLowerCase();
@@ -402,7 +414,8 @@
             el("span", { className: "badges" }, [
               p.status === "draft" ? el("span", { className: "badge badge-grey", text: t("hidden") }) : null,
               p.featured ? el("span", { className: "badge badge-pink", text: t("featured") }) : null,
-              allOut ? el("span", { className: "badge badge-warn", text: t("soldOut") }) : null
+              allOut ? el("span", { className: "badge badge-warn", text: t("soldOut") }) : null,
+              salePercent(p) ? el("span", { className: "badge badge-sale", text: t("onSale", { n: salePercent(p) }) }) : null
             ])
           ]),
           el("span", { className: "row-edit", text: t("edit") })
@@ -448,6 +461,14 @@
     if (index >= 0) draft = clone(state.data.products[index]);
     else draft = { id: "", name: "", name_en: "", category: state.filter !== "all" ? state.filter : (state.data.categories[0] || {}).id, description: "", description_en: "", featured: false, images: [], variants: [{ id: "", price: null, available: true }] };
     draft._many = draft.variants.length > 1 || draft.variants.some(function (v) { return v.shade || v.shade_en; });
+    // In the editor "price" is the normal price and _saleText the discounted one
+    draft._discount = false;
+    draft.variants.forEach(function (v) {
+      if (typeof v.oldPrice === "number" && typeof v.price === "number" && v.oldPrice > v.price) {
+        v._saleText = v.price.toFixed(3); v.price = v.oldPrice; draft._discount = true;
+      }
+      delete v.oldPrice;
+    });
     dirty = false;
     state.view = "edit";
     render();
@@ -559,6 +580,11 @@
       } else {
         parts.push(field(t("price"), pInput));
       }
+      if (p._discount) {
+        parts.push(field(t("salePrice"), el("input", { type: "text", inputmode: "decimal", dir: "ltr", className: "sale-input", placeholder: t("salePh"), value: v._saleText || "",
+          oninput: function (e) { dirty = true; v._saleText = e.target.value; },
+          onblur: function (e) { var n = parsePrice(e.target.value); if (!isNaN(n)) { e.target.value = n.toFixed(3); v._saleText = e.target.value; } } })));
+      }
       parts.push(el("div", { className: "checks" }, [tbc, stock]));
       return el("div", { className: p._many ? "variant" : "variant single" }, parts);
     }
@@ -568,7 +594,7 @@
       el("button", { type: "button", className: "btn btn-small", text: t("samePrice"), onclick: function () {
         var n = parsePrice(document.getElementById("same-price").value);
         if (isNaN(n)) return;
-        p.variants.forEach(function (v) { v.price = n; v._priceText = ""; v._tbcTicked = false; });
+        p.variants.forEach(function (v) { v.price = n; v._priceText = n.toFixed(3); v._tbcTicked = false; });
         dirty = true; render();
       } })
     ]);
@@ -577,7 +603,26 @@
       el("h2", { text: t("priceSection") }),
       modeRow,
       p._many ? field(t("optionLabel") + " (" + t("optional") + ")", textInput(p.optionLabel, function (x) { p.optionLabel = x; }, { placeholder: t("optionLabelPh") })) : null,
-      p._many && p.variants.length > 1 ? samePrice : null
+      p._many && p.variants.length > 1 ? samePrice : null,
+      el("div", { className: "discount-box" + (p._discount ? " on" : "") }, [
+        check(t("discountOn"), p._discount, function (on) { p._discount = on; render(); }),
+        p._discount ? el("p", { className: "hint", text: t("discountHint") }) : null,
+        p._discount ? el("div", { className: "field" }, [
+          el("label", { for: "pct", text: t("percentLabel") }),
+          el("div", { className: "same-price" }, [
+            el("input", { type: "text", inputmode: "decimal", dir: "ltr", id: "pct", placeholder: t("percentPh") }),
+            el("button", { type: "button", className: "btn btn-small", text: t("applyPercent"), onclick: function () {
+              var pct = parsePrice(document.getElementById("pct").value);
+              if (isNaN(pct) || pct <= 0 || pct >= 100) return;
+              p.variants.forEach(function (v) {
+                var normal = parsePrice(v._priceText !== undefined && v._priceText !== "" ? v._priceText : v.price);
+                if (!isNaN(normal)) v._saleText = (Math.round(normal * (100 - pct) * 10) / 1000).toFixed(3);
+              });
+              dirty = true; render();
+            } })
+          ])
+        ]) : null
+      ])
     ].concat(p.variants.map(variantBlock)).concat([
       p._many ? el("button", { type: "button", className: "btn btn-outline", onclick: function () {
         // Keep typed prices when the list redraws
@@ -648,6 +693,13 @@
         if (isNaN(n)) return { error: t("errPrice") };
         v.price = n;
       }
+      delete v.oldPrice;
+      if (p._discount && v.price !== null) {
+        var sale = parsePrice(v._saleText);
+        if (!String(v._saleText || "").trim()) return { error: t("errSaleMissing") };
+        if (isNaN(sale) || sale >= v.price) return { error: t("errSale") };
+        v.oldPrice = v.price; v.price = sale;
+      }
       if (many) {
         v.shade = (v.shade || "").trim();
         v.shade_en = (v.shade_en || "").trim();
@@ -656,10 +708,10 @@
       }
       if (!v.id) v.id = uniqueId(p.id + "-" + (many ? (slug(v.shade_en || v.shade) || shortId()) : "default"), takenVariants);
       else takenVariants[v.id] = true;
-      delete v._priceText; delete v._tbcTicked;
+      delete v._priceText; delete v._tbcTicked; delete v._saleText;
     }
     if (many && !(p.optionLabel || "").trim()) { delete p.optionLabel; delete p.optionLabel_en; }
-    delete p._many;
+    delete p._many; delete p._discount;
     // Photo descriptions for screen readers, taken from the product name
     p.images = p.images.map(function (img) { return img.alt ? img : { src: img.src, alt: p.name, alt_en: p.name_en || undefined }; });
     ["name_en", "description", "description_en", "optionLabel", "optionLabel_en"].forEach(function (k) { if (typeof p[k] === "string" && !p[k].trim()) delete p[k]; });
@@ -669,7 +721,7 @@
       var ordered = {}; order.forEach(function (k) { if (p[k] !== undefined) ordered[k] = p[k]; }); p = ordered;
     }
     p.variants = p.variants.map(function (v) {
-      var o = {}; ["id", "shade", "shade_en", "swatch", "swatchImage", "image", "price", "available"].forEach(function (k) { if (v[k] !== undefined && v[k] !== "") o[k] = v[k]; });
+      var o = {}; ["id", "shade", "shade_en", "swatch", "swatchImage", "image", "price", "oldPrice", "available"].forEach(function (k) { if (v[k] !== undefined && v[k] !== "") o[k] = v[k]; });
       if (!("price" in o)) o.price = null; o.available = v.available !== false; return o;
     });
     return { product: p };

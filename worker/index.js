@@ -329,6 +329,7 @@ function cleanCatalog(raw) {
                 case "swatch": if (v.swatch) { if (!COLOR.test(v.swatch)) bad("variant"); o.swatch = v.swatch.toUpperCase(); } break;
                 case "swatchImage": case "image": if (v[vk]) { const s = text(v[vk], 200); if (!IMAGE_SRC.test(s) || s.includes("..")) bad("photo"); o[vk] = s; } break;
                 case "price": o.price = price(v.price); break;
+                case "oldPrice": o.oldPrice = price(v.oldPrice); break;
                 case "available": o.available = v.available === true; break;
                 default: break; // unknown fields are dropped
               }
@@ -336,6 +337,8 @@ function cleanCatalog(raw) {
             if (!o.id) bad("variant");
             if (!("price" in o)) o.price = null;
             if (!("available" in o)) o.available = true;
+            // A discount only makes sense when the old price is higher than the new one
+            if ("oldPrice" in o && (o.oldPrice === null || o.price === null || o.oldPrice <= o.price)) delete o.oldPrice;
             return o;
           });
           break;
@@ -381,7 +384,7 @@ function cleanSettings(raw) {
    always have three decimals (3.500), so the file stays easy to read. */
 
 function value(v, key) {
-  if (key === "price" || key === "deliveryFeeOMR") return v === null ? "null" : Number(v).toFixed(3);
+  if (key === "price" || key === "oldPrice" || key === "deliveryFeeOMR") return v === null ? "null" : Number(v).toFixed(3);
   return JSON.stringify(v);
 }
 

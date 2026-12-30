@@ -312,6 +312,7 @@ How it works: pressing Save sends the change to `worker/index.js` (a small Cloud
 
 * It needs two secrets in Cloudflare (Workers & Pages > sula-products > Settings > Variables and Secrets), never in the code: `ADMIN_PASSWORD` and `GITHUB_TOKEN` (a fine-grained token for this repository only, with Contents: Read and write).
 * Changing `ADMIN_PASSWORD` signs everyone out. Sessions otherwise last 30 days.
+* Discounts: tick "On sale" on a product and type the sale price (or a percentage). The file stores `"price"` = what the customer pays and `"oldPrice"` = the normal price; the shop shows the old price crossed out with a "-20%" badge, and the cart and WhatsApp message use the sale price. Remove `oldPrice` (or untick "On sale") to end the sale.
 * Photos are shrunk to 1200px JPEG in the browser before upload.
 * The saved file keeps the usual layout (one line per photo and per shade, prices with 3 decimals), so hand edits and admin edits mix fine.
 * Because the owner now edits `main` directly, always pull the latest `main` before editing products by hand.

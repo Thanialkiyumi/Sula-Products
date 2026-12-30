@@ -1589,7 +1589,8 @@ html[lang="en"] .footer-head { text-transform: uppercase; letter-spacing: 0.1em;
 .product-card img,
 .gallery-main img,
 .gallery-thumbs img { object-fit: contain; }
-.gallery-main { background: #FDF5EE; }
+.gallery-main { background: #FCE4EA; }
+.product-card img, .gallery-thumbs img { background: #FCE4EA; }
 .badge-draft { background: rgba(255, 255, 255, 0.95); color: var(--rose); border: 1px solid var(--blush-deep); }
 
 /* Category tiles: one centred row on wide screens, a swipeable row on phones */

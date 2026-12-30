@@ -85,6 +85,9 @@
 
       "card.sample": "تجريبي",
       "card.out": "غير متوفر",
+      "card.sale": "خصم {n}%",
+      "price.was": "بدلاً من",
+      "msg.discount": "(بعد خصم {n}%، السعر قبل الخصم {was})",
       "card.draft": "معاينة فقط",
       "card.noPrice": "السعر غير متوفر",
       "card.options": "{n} خيارات",
@@ -274,6 +277,9 @@
 
       "card.sample": "Sample",
       "card.out": "Unavailable",
+      "card.sale": "{n}% off",
+      "price.was": "was",
+      "msg.discount": "({n}% off, was {was})",
       "card.draft": "Preview only",
       "card.noPrice": "Price unavailable",
       "card.options": "{n} options",

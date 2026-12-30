@@ -62,8 +62,21 @@
     return whole + "." + fraction + " " + currencyLabel;
   }
 
-  function priceEl(baisa, tag) {
+  // wasBaisa (optional): the price before a discount, shown crossed out
+  function priceEl(baisa, tag, wasBaisa) {
+    if (typeof wasBaisa === "number" && wasBaisa > baisa) {
+      return el(tag || "span", { className: "price-pair" }, [
+        el("span", { className: "price price-now", text: formatBaisa(baisa) }),
+        el("del", { className: "price price-was", "aria-label": t("price.was") + " " + formatBaisa(wasBaisa), text: formatBaisa(wasBaisa) })
+      ]);
+    }
     return el(tag || "span", { className: "price", text: formatBaisa(baisa) });
+  }
+
+  // 3000 instead of 4400 -> 32
+  function discountPercent(baisa, wasBaisa) {
+    if (typeof wasBaisa !== "number" || typeof baisa !== "number" || wasBaisa <= baisa) return 0;
+    return Math.round((1 - baisa / wasBaisa) * 100);
   }
 
   /* ---------- Safety checks for values coming from JSON ---------- */
@@ -122,6 +135,9 @@
         // "price": null means the price is not set yet: shown as "price to be confirmed", cannot be ordered
         var priceTbc = v.price === null || v.price === undefined;
         var priceBaisa = priceTbc ? null : toBaisa(v.price);
+        // "oldPrice": the price before a discount. "price" is always what the customer pays.
+        var wasBaisa = priceBaisa !== null && v.oldPrice !== null && v.oldPrice !== undefined ? toBaisa(v.oldPrice) : null;
+        if (wasBaisa !== null && wasBaisa <= priceBaisa) wasBaisa = null;
         if (priceBaisa === null && !priceTbc) console.warn("products.json: variant \"" + vid + "\" has an invalid price, so it is shown as unavailable.");
         seenVariants[vid] = true;
         variants.push({
@@ -132,6 +148,7 @@
           // Optional: a small photo of the real shade, cropped from the owner's product photo
           swatchImage: v.swatchImage ? safeImageSrc(v.swatchImage) : null,
           priceBaisa: priceBaisa,
+          wasBaisa: wasBaisa,
           priceTbc: priceTbc,
           // Draft products can never be ordered, whatever "available" says
           available: !draft && v.available === true && priceBaisa !== null
@@ -160,7 +177,9 @@
         images: images,
         variants: variants,
         hasOptions: variants.length > 1 || variants.some(function (v) { return v.shade; }),
-        priceTbc: variants.every(function (v) { return v.priceTbc; })
+        priceTbc: variants.every(function (v) { return v.priceTbc; }),
+        // Biggest discount among the shades, for the "-20%" badge
+        salePercent: variants.reduce(function (m, v) { return Math.max(m, discountPercent(v.priceBaisa, v.wasBaisa)); }, 0)
       });
     });
 
@@ -408,10 +427,12 @@
   }
 
   function priceSummary(product) {
-    var prices = product.variants.filter(function (v) { return v.priceBaisa !== null; }).map(function (v) { return v.priceBaisa; });
-    if (!prices.length) return null;
+    var priced = product.variants.filter(function (v) { return v.priceBaisa !== null; });
+    if (!priced.length) return null;
+    var prices = priced.map(function (v) { return v.priceBaisa; });
     var min = Math.min.apply(null, prices), max = Math.max.apply(null, prices);
-    return { min: min, max: max, varies: min !== max };
+    var cheapest = priced.filter(function (v) { return v.priceBaisa === min; })[0];
+    return { min: min, max: max, varies: min !== max, wasMin: cheapest.wasBaisa };
   }
 
   function isAvailable(product) {
@@ -444,13 +465,14 @@
     var priceNode = product.priceTbc
       ? el("span", { className: "muted price-tbc", text: t("price.tbc") })
       : summary
-      ? (summary.varies ? el("span", null, [t("price.from"), priceEl(summary.min)]) : priceEl(summary.min))
+      ? (summary.varies ? el("span", null, [t("price.from"), priceEl(summary.min, null, summary.wasMin)]) : priceEl(summary.min, null, summary.wasMin))
       : el("span", { className: "muted", text: t("card.noPrice") });
 
     return el("li", { className: "product-card rise", style: { "--i": String(Math.min(index || 0, 8)) } }, [
       el("div", { className: "thumb" }, [
         imageEl(product.images[0]),
         product.sample ? el("span", { className: "badge", text: t("card.sample") }) : null,
+        product.salePercent && !product.draft ? el("span", { className: "badge badge-sale", text: t("card.sale", { n: product.salePercent }) }) : null,
         product.draft ? el("span", { className: "badge badge-draft", text: t("card.draft") }) : null,
         available || product.priceTbc || product.draft ? null : el("span", { className: "badge badge-out", text: t("card.out") })
       ]),
@@ -624,6 +646,7 @@
     toBaisa: toBaisa,
     formatBaisa: formatBaisa,
     priceEl: priceEl,
+    discountPercent: discountPercent,
     boot: boot,
     toast: toast,
     t: t,

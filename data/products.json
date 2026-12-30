@@ -193,6 +193,27 @@
         {"id": "huda-blush-filter-liquid-blush-cotton-candy", "shade": "Cotton Candy", "shade_en": "Cotton Candy", "swatch": "#EE7472", "swatchImage": "images/products/swatches/huda-blush-filter-liquid-blush-cotton-candy.jpg", "price": 3.000, "available": true},
         {"id": "huda-blush-filter-liquid-blush-intense-guava", "shade": "Intense Guava", "shade_en": "Intense Guava", "swatch": "#E5014A", "swatchImage": "images/products/swatches/huda-blush-filter-liquid-blush-intense-guava.jpg", "price": 3.000, "available": true}
       ]
+    },
+    {
+      "id": "huda-easy-blur-foundation",
+      "name": "كريم أساس إيزي بلير من هدى بيوتي",
+      "name_en": "Huda Beauty Easy Blur Foundation",
+      "category": "face",
+      "optionLabel": "اللون",
+      "optionLabel_en": "Shade",
+      "description": "كريم أساس هدى بيوتي بقوام كريمي سهل الدمج، تغطية كاملة تخفي التصبغات والعيوب. يناسب جميع أنواع البشرة.",
+      "description_en": "Huda Beauty foundation with a creamy, easy-to-blend texture and full coverage that hides pigmentation and blemishes. Suits all skin types.",
+      "featured": true,
+      "images": [
+        {"src": "images/products/huda-easy-blur-foundation.jpg", "alt": "كريم أساس إيزي بلير من هدى بيوتي مع عينة من اللون", "alt_en": "Huda Beauty Easy Blur Foundation with a swatch"},
+        {"src": "images/products/huda-easy-blur-foundation-shades.jpg", "alt": "علب الدرجات 100B و150G و210B و220N وتجربتها على اليد", "alt_en": "Shades 100B, 150G, 210B and 220N, boxes and hand swatches"}
+      ],
+      "variants": [
+        {"id": "huda-easy-blur-foundation-100b", "shade": "Milkshake 100B", "shade_en": "Milkshake 100B", "swatch": "#FCDCBA", "swatchImage": "images/products/swatches/huda-easy-blur-foundation-100b.jpg", "price": 4.000, "available": true},
+        {"id": "huda-easy-blur-foundation-150g", "shade": "Crème Brûlée 150G", "shade_en": "Crème Brûlée 150G", "swatch": "#FBDCB2", "swatchImage": "images/products/swatches/huda-easy-blur-foundation-150g.jpg", "price": 4.000, "available": true},
+        {"id": "huda-easy-blur-foundation-210b", "shade": "Chai 210B", "shade_en": "Chai 210B", "swatch": "#F5C6A1", "swatchImage": "images/products/swatches/huda-easy-blur-foundation-210b.jpg", "price": 4.000, "available": true},
+        {"id": "huda-easy-blur-foundation-220n", "shade": "Custard 220N", "shade_en": "Custard 220N", "swatch": "#F9CB95", "swatchImage": "images/products/swatches/huda-easy-blur-foundation-220n.jpg", "price": 4.000, "available": true}
+      ]
     }
   ]
 }
